@@ -1,0 +1,9 @@
+{
+  "name": "Study Timer",
+  "short_name": "Study Timer",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "description": "공부 시간을 기록하는 Study Timer"
+}
